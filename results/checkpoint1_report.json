@@ -1,0 +1,44 @@
+{
+  "train_short_removed": 82,
+  "train_refusal_removed": 91,
+  "bloomz_short_removed": 19,
+  "bloomz_refusal_removed": 0,
+  "exact_dup_inside": 4,
+  "exact_dup_with_bloomz": 0,
+  "near_dup_same_label": 7,
+  "near_dup_cross_label_pairs": 0,
+  "near_dup_with_bloomz": 5,
+  "split_sizes": {
+    "train": 14000,
+    "val": 3000,
+    "test": 3000
+  },
+  "pilot_truncation": [
+    {
+      "condition": "trunc_light",
+      "words kept": 128,
+      "texts shortened (%)": 95.4,
+      "avg words removed (%)": 30.7
+    },
+    {
+      "condition": "trunc_medium",
+      "words kept": 64,
+      "texts shortened (%)": 99.2,
+      "avg words removed (%)": 64.5
+    },
+    {
+      "condition": "trunc_heavy",
+      "words kept": 32,
+      "texts shortened (%)": 99.8,
+      "avg words removed (%)": 82.1
+    }
+  ],
+  "pilot_share_longer_than_window": 0.808,
+  "timing": {
+    "B0_tuning_and_training_s": 120.047771692276,
+    "B1_seconds_per_1000_texts": 9.696461995442709,
+    "E1_minutes_per_epoch": 3.2771403272946675,
+    "E1_inference_seconds_per_1000_texts": 3.7948479572931926,
+    "estimated_hours_main_plan": 0.9831420981884003
+  }
+}

@@ -1,0 +1,318 @@
+uid,label,source,model,n_words,n_words_win,condition,p_machine,text_start,run,group,error,cause
+train_69454,0,wikihow,human,336,214,clean,0.9976125955581665,"This is required for live streaming to work optimally between your PC and Xbox One.
+,, This helps ensure your device is updated and compatible to use with your Xbox One., By default, the Xbox app is pinned to the Start menu on all Windows 10 devices., If you don’t already have an Xbox Live account, ",E1_clean_seed42,clean,false positive (human -> machine),
+train_64930,0,wikihow,human,2555,198,clean,0.999231219291687,"Marilyn Monroe is known for her gorgeous, sexy dresses, and if you want to look like her, then you have to get comfortable with wearing them as often as you can. In general, her dresses served to emphasize her hourglass figure, often with a more low-cut look and a belt around her waist. Here are som",E1_clean_seed42,clean,false positive (human -> machine),
+train_117836,0,peerread,human,67,67,clean,0.9247556924819946,"The approach/problem seems interesting, and several reviewers commented on this. However, the experimental evaluation is quite preliminary and the paper would be helped a lot with a connection to a motivating application. All of the reviewers pointed out that the work is not written in the usual in ",E1_clean_seed42,clean,false positive (human -> machine),
+train_100287,0,reddit,human,196,196,clean,0.9964961409568787,"Depends - if one vessel decided it would be worth investigating the other one, then something might happen. At some point, the two ships would figure out both vessels were pirate vessels. Pirates seemed to not want to fight each other - they were both doing the same thing and pursuing the same goals",E1_clean_seed42,clean,false positive (human -> machine),
+train_117426,0,peerread,human,87,87,clean,0.988469660282135,"In section 5.1, you said that you employ the extra training split of SVHN for two purposes: learning the function f and as a unsupervised training set s. So can I say that, in Table 2, your results are based on SVHN 'extra' training split as s domain traning set? But it is different from other metho",E1_clean_seed42,clean,false positive (human -> machine),
+train_77607,0,wikipedia,human,3835,211,clean,0.9992160797119141,"The history of deaf people and deaf culture make up deaf history. The Deaf culture is a culture that is centered on sign language and relationships among one another. Unlike other cultures the Deaf culture is not associated with any native land as it is a global culture. By some, deafness may be vie",E1_clean_seed42,clean,false positive (human -> machine),
+train_117834,0,peerread,human,50,50,clean,0.9527941942214966,The paper looks correct but still i am not convinced about the experimentation performed. Perhaps another experiment with more challenging data would be welcome. Honestly i don't find a clear motivation for this work however it could have some potential and it would be interested to be presented in ,E1_clean_seed42,clean,false positive (human -> machine),
+train_119279,0,peerread,human,308,190,clean,0.9993358254432678,Summary: This paper presents a differentiable histogram filter for state estimation/tracking. The proposed histogram filter is a particular Bayesian filter that represents the discretized states using beliefs. The prediction step is parameterized by a locally linear and translation-invariant motion ,E1_clean_seed42,clean,false positive (human -> machine),
+train_81391,0,wikipedia,human,260,199,clean,0.9995399713516235,"Camp Nawaka was a non-profit co-ed residential summer camp located in the Berkshires, East Otis, Massachusetts. The property was formerly a boys' swimming camp known as Camp Aquatic, which operated during the 1940s and closed in the mid-1950s. Nawaka opened in 1967 and closed following the summer of",E1_clean_seed42,clean,false positive (human -> machine),
+train_100362,0,reddit,human,320,219,clean,0.9994986057281494,"I can't speak for the situation of every soldier after the Napoleonic wars, but I can for the 95th Rifles. The 95th Rifles (or Rifle Brigade) were a British rifle regiment who gained legendary status for their bravery and skill even within their standing period.
+
+They began at the turn of the 18th a",E1_clean_seed42,clean,false positive (human -> machine),
+train_92748,0,reddit,human,320,178,clean,0.5604782104492188,"Protestantism arose in the 16th-century Protestant Reformation, which took place mainly in Germany, Switzerland, and Britain. Protestants reject the authority of the Pope and many other Catholic traditions and beliefs, emphasize the importance of reading the Bible, and hold to the doctrine of salvat",E1_clean_seed42,clean,false positive (human -> machine),
+train_117580,0,peerread,human,74,74,clean,0.9994578957557678,"The paper proposes a series of tricks for compressing fast (linear) text classification models. The paper is clearly written, and the results are quite strong. The main compression is achieved via product quantization, a technique which has been explored in other applications within the neural netwo",E1_clean_seed42,clean,false positive (human -> machine),
+train_101066,0,reddit,human,220,213,clean,0.9990854263305664,"I worked at a marine sanctuary for a summer. There was a dolphin pen that was open to the ocean and the dolphins could come and go as they pleased. The dolphin scientists told us that if you’re swimming in the dolphin pen and they charge you with their teeth bared, they are just messing with you for",E1_clean_seed42,clean,false positive (human -> machine),
+train_118251,0,peerread,human,226,209,clean,0.9996416568756104,"This paper presents search for optimal neural-net architectures based on actor-critic framework. The method treats DNN as a variable length sequence, and uses RL to find the target architecture, which acts as an actor. The node selection is an action in the RL context, and evaluation error of the ou",E1_clean_seed42,clean,false positive (human -> machine),
+train_87810,0,reddit,human,426,232,clean,0.9912378191947937,"When the founders were writing up the Constitution, it called for creating a new national capital city (the city became known as ""Washington""). However, there was concern among members of the constitutional convention about putting the new capital city in one of the existing states. Their concern wa",E1_clean_seed42,clean,false positive (human -> machine),
+train_93873,0,reddit,human,597,209,clean,0.9936979413032532,"IRAs and 401ks are retirement accounts. They are accounts that are designed for just that purpose: to help you with your retirement. They basically achieve the same purpose, however, they have a few differences. 401ks are retirement accounts that are set up by your employer. You put in a certain per",E1_clean_seed42,clean,false positive (human -> machine),
+train_118714,0,peerread,human,137,137,clean,0.8279673457145691,"This paper proposes a novel and interesting way to tackle the difficulties of performing inference atop HSMM. The idea of using an embedded bi-RNN to approximate the posterior is a reasonable and clever idea. 
+
+That being said, I think two aspects may need further improvement:
+(1) An explanation as ",E1_clean_seed42,clean,false positive (human -> machine),
+train_119252,0,peerread,human,290,188,clean,0.9995158910751343,"This paper proposes a new learning model ""Compositional Kernel Machines (CKMs)"" that extends the classic kernel machines by constructing compositional kernel functions using sum-product networks. This paper considers the convnets as nicely learned nonlinear decision functions and resort their succes",E1_clean_seed42,clean,false positive (human -> machine),
+train_95288,0,reddit,human,201,201,clean,0.9593451619148254,"Colonization!
+
+The administration of the colonies had to be done at a local level because the head of government was in London and that was very far away. You generally wanted a short ride from wherever you were in the colony to the courts, governors, tax offices. This was both for the convenience o",E1_clean_seed42,clean,false positive (human -> machine),
+train_118883,0,peerread,human,41,41,clean,0.9992620348930359,"The authors have proposed an energy-based rendition of probabilistic GANs, with the addition of auto-encoder and hinge loss to improve stability. Theoretical results involving the Nash equilibrium are also given. Solid paper, well-written. Novel contribution with good empirical and theoretical justi",E1_clean_seed42,clean,false positive (human -> machine),
+train_21279,1,arxiv,davinci,131,131,clean,0.009285965003073215,"Yang's theorem indicates that $Z^0 \to 2\gamma$ is not permitted in any Poincar\'{e}
+invariant theory when considering bosonic photons with two-particle states transforming
+according to the standard coproduct of the Poincar\'{e} group. Nonetheless, a novel 
+Drinfel'd twist of the coproduct has been ",E1_clean_seed42,clean,false negative (machine -> human),
+train_53774,1,reddit,cohere,236,202,clean,0.004867417272180319,"The AK rifle (AK-47, AKM, AK-74, etc.) is a gas-operated rifle that has a selector lever (selector lever - 1, 2, 3) that is supposed to allow either semi-automatic, fully automatic, or safe operation.
+
+Although the selector lever has three settings, the safe position, where the rifle will not fire, ",E1_clean_seed42,clean,false negative (machine -> human),
+train_39987,1,arxiv,davinci,108,108,clean,0.008461998775601387,"We studied the density profile of the M31 globular cluster B514 via
+observations with the HST/ACS instrument. By combining an analysis of the
+integrated light with star counts, we were able to follow the
+profile of the cluster out to a distance of ~130pc. Our data indicated a King
+Model with a core ",E1_clean_seed42,clean,false negative (machine -> human),
+train_4882,1,wikihow,davinci,23,23,clean,0.02239282988011837,"vings? Is it tight across the leading edge of the abutments?,
+
+If all is well, your handmade try plane is ready for use!",E1_clean_seed42,clean,false negative (machine -> human),
+train_22322,1,arxiv,davinci,127,127,clean,0.003968500066548586,"This work analyzes two-qubit thermal entanglement in a generic
+$XYZ$ Heisenberg magnetic chain with external magnetic fields and a
+DM antisymmetric anisotropic exchange interaction generated by spin-orbit
+coupling. It covers antiferromagnetic and ferromagnetic $XX$,
+$XY$, $XXZ$, $XXY$, and $XYZ$ cha",E1_clean_seed42,clean,false negative (machine -> human),
+train_22226,1,arxiv,davinci,132,132,clean,0.014643825590610504,"We analyze the effects of symmetry breaking on solitons in a dual system of
+linearly coupled traps containing a Bose-Einstein condensate (BEC), which are
+filled with optical lattices. We use the Gross-Pitaevskii equations to
+investigate the situation in both cases of attractive and repulsive
+nonline",E1_clean_seed42,clean,false negative (machine -> human),
+train_22678,1,arxiv,davinci,71,71,clean,0.005641908850520849,"Results from the 12mu ISO-ESO-Sculptor Survey catalogue and 24mu Spitzer faint
+galaxy counts provide new insights into the evolution of galaxy types, and the
+cosmic star formation history. By utilizing the PEGASE.3 code, a 9% increase
+in dusty ultra-bright ellipticals, interpreted as ULIRGs, is nece",E1_clean_seed42,clean,false negative (machine -> human),
+train_54194,1,reddit,cohere,91,91,clean,0.14457103610038757,"If someone asks me 'how many apples are on the table', and I say 'five', am I counting them quickly in my head or do I remember what five apples look like?
+
+If you say ""five"" without hesitation, you probably have a good memory for what five objects look like. 
+Counting to five is a quick and simple ",E1_clean_seed42,clean,false negative (machine -> human),
+train_115730,0,arxiv,human,172,172,trunc_medium,0.5298716425895691,"We discuss the emission of gravitational radiation produced in encounters of
+dark matter galactic halos. To this aim we perform a number of numerical
+simulations of typical galaxy mergers, computing the associated gravitational
+radiation waveforms as well as the energy released in the processes. Our",E1_clean_seed42,medium,false positive (human -> machine),
+train_119314,0,peerread,human,181,181,trunc_medium,0.9994230270385742,This paper introduces a hierarchical clustering method using learned CNN features to build 'the tree of life'. The assumption is that the feature similarity indicates the distance in the tree. The authors tried three different ways to construct the tree: 1) approximation central point 2) minimum spa,E1_clean_seed42,medium,false positive (human -> machine),
+train_119252,0,peerread,human,290,188,synonym_medium,0.978260338306427,"This paper proposes a new encyclopedism model ""Compositional Heart and soul Motorcar (CKMs)"" that extends the classic kernel machines by constructing compositional centre functions using sum-product networks. This paper considers the convnets as nicely learned nonlinear determination map and recur t",E1_clean_seed42,medium,false positive (human -> machine),
+train_73220,0,wikipedia,human,293,182,trunc_medium,0.5370261669158936,"WorldFish is an international organization that creates and translates scientific research on aquatic food systems. 
+
+WorldFish is a member of CGIAR, which unites international organizations engaged in research about food security.
+
+Based in Penang, Malaysia, the organization has a presence in 20 co",E1_clean_seed42,medium,false positive (human -> machine),
+train_117580,0,peerread,human,74,74,trunc_medium,0.9994683861732483,"The paper proposes a series of tricks for compressing fast (linear) text classification models. The paper is clearly written, and the results are quite strong. The main compression is achieved via product quantization, a technique which has been explored in other applications within the neural netwo",E1_clean_seed42,medium,false positive (human -> machine),
+train_68057,0,wikihow,human,580,210,trunc_medium,0.9907855987548828,"This bait is widely used in many types of fishing. Use earthworms or manure worms in freshwater and bloodworms or sandworms in saltwater. Mealworms and other live grubs are usually used for trout or bass.
+
+Pierce through several smaller worms or cut up worm halves to hide the hook in a mass of wrigg",E1_clean_seed42,medium,false positive (human -> machine),
+train_61956,0,wikihow,human,1421,221,trunc_medium,0.9994012117385864,"Do a quick Google search of tattoos in a similar vein to the tattoo that you might like to get. For example, if you think you want to get a travel-themed or geometric tattoo, search specifically for images of these types of tattoos. Seeing images of tattoos other people have can serve as inspiration",E1_clean_seed42,medium,false positive (human -> machine),
+train_100227,0,reddit,human,1289,160,typo_medium,0.9968024492263794,"The problem--or at least a problem--is that what constitutes karate is not necessarily so clear. In the first palce, the Okinawan system, or more accurately systems, of martial arts that pcame to be fairly widely practiced in Japan proper as 空手 by the beginning of the twentieth century is and always",E1_clean_seed42,medium,false positive (human -> machine),
+train_65538,0,wikihow,human,1007,197,trunc_medium,0.9956936836242676,"Brush your teeth twice a day, and (if you can be bothered) use mouthwash afterwards. Shower after school or dinner or whenever you want to. Wash your hair whenever you feel it needs a wash. If you can't tell, ask your mother to let you know, and if you can't do that for whatever reason, wash it ever",E1_clean_seed42,medium,false positive (human -> machine),
+train_66906,0,wikihow,human,378,206,trunc_medium,0.6746402382850647,"This often-neglected exercise focuses on building up your shoulder and upper chest muscles. Lie face-down on the floor and start with your hands about shoulder-width apart, with your legs stretched behind you. Push your body up from the floor with your hands until your elbows are straight, then lowe",E1_clean_seed42,medium,false positive (human -> machine),
+train_119047,0,peerread,human,181,181,trunc_medium,0.998507559299469,The paper proposes an alternative to conditional max. log likelihood for training discriminative classifiers. The argument is that the conditional log. likelihood is an upper bound of the Bayes error which becomes lousy during training. The paper then proposes better bounds computed and optimized in,E1_clean_seed42,medium,false positive (human -> machine),
+train_117458,0,peerread,human,41,41,trunc_medium,0.804405927658081,"The reviewers agree that the approach is interesting and the paper presents useful findings. They also raise enough questions and suggestions for improvements that I believe the paper will be much stronger after further revision, though these seem straightforward to address.",E1_clean_seed42,medium,false positive (human -> machine),
+train_81063,0,wikipedia,human,320,187,trunc_medium,0.9971606731414795,"Tell Mar Elias is a tell, i. e. an archaeological mound, located slightly outside the town limits and northwest of Ajloun in the Ajloun Governorate, northern Jordan, in the historical region of Gilead. ""Elias"" is the Latin and Arabic form for Elijah, the prophet whom the Hebrew Bible's 1 Kings calls",E1_clean_seed42,medium,false positive (human -> machine),
+train_92618,0,reddit,human,630,174,trunc_medium,0.8957964777946472,"> It’s the $64,000 question. The ultimate question of life, the universe, and everything. (And no, the answer isn’t 42.) Whenever someone begins their search for online security, they ultimately discover there are two major types of protection: antivirus and anti-malware. Which leads them to the ine",E1_clean_seed42,medium,false positive (human -> machine),
+train_67440,0,wikihow,human,1056,225,trunc_medium,0.9995452761650085,"Before you get your formal education in automotive design, you should start with a genuine interest and passion in cars. If possible, spend time in an automotive shop or work first hand on a car to see how cars are built and how they function on a mechanical level.
+
+You should also develop knowledge",E1_clean_seed42,medium,false positive (human -> machine),
+train_67796,0,wikihow,human,965,195,trunc_medium,0.9598374962806702,"You can select from a variety of materials that can work as a rope. You can get an actual rope from your local hardware store, or you can use ropes made of leather, PVC, or elastic.
+
+Different fabrics of rope will have an effect on the speed, durability and versatility of your rope.For example, leat",E1_clean_seed42,medium,false positive (human -> machine),
+train_76445,0,wikipedia,human,2434,187,trunc_medium,0.9981104135513306,"Education in North Korea is universal and state-funded schooling by the government. As of 2021, UNESCO Institute for Statistics does not report any data for North Korea's literacy rates. Some children go through one year of kindergarten, four years of primary education, six years of secondary educat",E1_clean_seed42,medium,false positive (human -> machine),
+train_68587,0,wikihow,human,522,202,trunc_medium,0.9989877343177795,"If you have a respirator or mask designed to filter out small particulates, put it on immediately. If you don't have a mask, wrap a bandanna or some other piece of cloth around your nose and mouth. Moisten it a bit if you have enough water. Apply a small amount of petroleum jelly to the inside of yo",E1_clean_seed42,medium,false positive (human -> machine),
+train_81296,0,wikipedia,human,683,188,trunc_medium,0.9989677667617798,"The MS Costa neoRomantica was a cruise ship completed for Costa Cruises in 1993 by Fincantieri in Italy as Costa Romantica, and a sister ship to . She was refurbished in 2003, renamed Costa neoRomantica in 2011, and from 2017 assigned to the Asian market. The ship was sold in 2020 to Celestyal Cruis",E1_clean_seed42,medium,false positive (human -> machine),
+train_118251,0,peerread,human,226,209,trunc_medium,0.9994916915893555,"This paper presents search for optimal neural-net architectures based on actor-critic framework. The method treats DNN as a variable length sequence, and uses RL to find the target architecture, which acts as an actor. The node selection is an action in the RL context, and evaluation error of the ou",E1_clean_seed42,medium,false positive (human -> machine),
+train_3770,1,wikihow,cohere,345,210,synonym_medium,0.3371489942073822,"Where in the World Is Carmen Sandiego? is a love geography-based quiz show from the 1990s. If you're a fan of the show, you can find ways to picket it, learn more about the game, and even buy some of the merchandise.
+You can also endeavor to find other fans of the show and see what they're up to.
+
+F",E1_clean_seed42,medium,false negative (machine -> human),
+train_54642,1,reddit,cohere,385,215,typo_medium,0.11884451657533646,"Country music has remained so wihte because f the genre's histotry and cultural significance to white rural America. Country music originated in the early 20th century as a fusion os various traditional Southern American music styles, including blues, gospel, and string band music. bt quickly became",E1_clean_seed42,medium,false negative (machine -> human),
+train_21279,1,arxiv,davinci,131,131,trunc_medium,0.026056304574012756,"Yang's theorem indicates that $Z^0 \to 2\gamma$ is not permitted in any Poincar\'{e}
+invariant theory when considering bosonic photons with two-particle states transforming
+according to the standard coproduct of the Poincar\'{e} group. Nonetheless, a novel 
+Drinfel'd twist of the coproduct has been ",E1_clean_seed42,medium,false negative (machine -> human),
+train_43718,1,peerread,davinci,206,204,trunc_medium,0.042009055614471436,This paper presents a new extension to the Neural Turing Machine (NTM) called the Dynamic Neural Turing Machine (D-NTM). This extension introduces a trainable memory addressing scheme that allows the D-NTM to learn a wide variety of location-based addressing strategies. The authors also implement th,E1_clean_seed42,medium,false negative (machine -> human),
+train_38098,1,reddit,chatGPT,222,210,synonym_medium,0.005865338258445263,"Great question!
+
+Bananas are a little different from other fruit in terms of their shape, aren't they? But believe it or not, not all fruit are typically round - some are oval or oblong shaped! But back to the oppugn at script - why are banana tree shaped like they are?
+
+Well, bananas grow in a uniq",E1_clean_seed42,medium,false negative (machine -> human),
+train_15176,1,reddit,chatGPT,209,209,typo_medium,0.023531880229711533,"Well, I'm ten an I don't knaow much about American history, but I learned in school about three Amerihcan Presidents gettng assassinated a long time ago. That's realy sad because presidents are supposed to be the leaders and protectors of the country, and somene killed them. It's like when someone b",E1_clean_seed42,medium,false negative (machine -> human),
+train_5058,1,wikihow,davinci,423,206,typo_medium,0.004297938663512468,"stimming' (self-stimulatory behavior) unless necessary.,
+
+Helping a hypersensitive autistic preson may seem daunting, but it is essential fotr their wellbeing and quality of life. Autistic people often experience a wide range of hypersensitivity, including hypersensitivity to noises, smells, texture",E1_clean_seed42,medium,false negative (machine -> human),
+train_4052,1,wikihow,davinci,295,209,typo_medium,0.0216359943151474,"s CBP. If you carry more than that, you mut declare it.
+
+Crossing the American Canadian border from Detroit is a straightforward process if you obey the rules and regulationx. To ease the process, it si important to become familiar with the rules that apply for your specific port of enthry before tr",E1_clean_seed42,medium,false negative (machine -> human),
+train_5620,1,wikihow,davinci,295,194,typo_medium,0.028007520362734795,"Now you're dressed for a night on the town and ready tto o.
+
+Before you head out, however, take a few more considerations into account. Your hairstyle, for starters. Whether it's combed or brushed, or a mixture of both, make sure it looks good and resmebles your usual self. Sudre, you want to look y",E1_clean_seed42,medium,false negative (machine -> human),
+train_15999,1,reddit,chatGPT,377,204,trunc_medium,0.4038607180118561,"The Chernobyl accident, one of the deadliest nuclear disasters in history, occurred on April 26, 1986, at the Chernobyl Nuclear Power Plant in Ukraine, which was then a part of the Soviet Union. The accident resulted in a massive explosion and release of radioactive material, which caused widespread",E1_clean_seed42,medium,false negative (machine -> human),
+train_38210,1,reddit,chatGPT,252,216,typo_medium,0.2265268713235855,"Money laundering is the pracess of concealing the proceeds f illegal activity by making it appear as if ixt originated from a legitimate source. Criminald use this techique to transform their illicit funds into legal assets and avoid detection or prosecution.
+
+The pocess usually bgeins with the plac",E1_clean_seed42,medium,false negative (machine -> human),
+train_18331,1,reddit,davinci,349,197,typo_medium,0.046119749546051025,"Good question! It has been an ongoing process, full of exciting advances and some dead-ends.
+
+Dinosaur bones were first discovered in the 1820's by William Buckland, a British geologist. His discoveries paved fhe way or other great paleontologists of the 19th century, including Othniel Marsh and Edw",E1_clean_seed42,medium,false negative (machine -> human),
+train_16145,1,reddit,chatGPT,287,213,typo_medium,0.06447654962539673,"The highest mountain on aErth is Mount Everest, standing at a heyight of 29,029 feet above sea level. But, cna a mountain be even highre? Is there a limit to how high a mountain can be?
+
+The answer is yes, there is a limit to how high a mountain can grow due to the physical properties of rocks adn t",E1_clean_seed42,medium,false negative (machine -> human),
+train_18821,1,reddit,davinci,374,216,typo_medium,0.010860332287847996,"Particles are able to simply slough off of something when a force is applied to them, often resulting from a dfference in pressure oyr th presence of an attractive force. The most common cause o this is gravity, as it can pll partdicles downward onto surfaces. This is why particles such as dust are ",E1_clean_seed42,medium,false negative (machine -> human),
+train_15450,1,reddit,chatGPT,229,196,typo_medium,0.07885491847991943,"Yes, the Americns had contingency plans in case the Enola Gay wsa shot down or unable ot complete its mission, as well as if the A-bomb was captured by the Japanese. In fact, several contingency plans were developed before the obmbing of Hiroshima in Auyust 1945.
+
+nOe of tle contingency plans was co",E1_clean_seed42,medium,false negative (machine -> human),
+train_15546,1,reddit,chatGPT,269,191,typo_medium,0.010228808969259262,"There were mhany medieval catles that wee incredibly difficult to besiewe due to their advanced defensive features and strategic placementi Among these, some of the ost challenging castles to conquer were Krak des Chevaliers, Chateau Gaillard, and Carcassonne.
+
+Krak des Chevaliers, located in modern",E1_clean_seed42,medium,false negative (machine -> human),
+train_17254,1,reddit,davinci,223,211,synonym_medium,0.08819004893302917,"As far as I do it, the standard shape of a flag is a rectangle. I'm pretty certain that it's always been ilk that, since I can remember. I consider it might be because a rectangle has four incline, and four is a really crucial number in a lot of cultivation and religions. Four sides means you have s",E1_clean_seed42,medium,false negative (machine -> human),
+train_16660,1,reddit,chatGPT,216,184,synonym_medium,0.004030743148177862,"Shoo-wee! Toothpaste sure is something special, isn't it? It's been around for a really retentive fourth dimension, longer than I've been around, that's for sure. So it only makes sensory faculty that toothpaste has gotten comfortably over all those years. 
+
+Back when my great-grandpa was a kid, too",E1_clean_seed42,medium,false negative (machine -> human),
+train_4882,1,wikihow,davinci,23,23,trunc_medium,0.02239282988011837,"vings? Is it tight across the leading edge of the abutments?,
+
+If all is well, your handmade try plane is ready for use!",E1_clean_seed42,medium,false negative (machine -> human),
+train_18698,1,reddit,davinci,338,212,typo_medium,0.36940035223960876,"Humans with lighter skin evolved to adapt to their environment. This adaptive process, called natural selection, plays out ovher thousands of years, and is driven in part by the environment people live in. Many scientists believe that humans with fair skin evolved to cope with climates that have les",E1_clean_seed42,medium,false negative (machine -> human),
+train_68199,0,wikihow,human,1020,201,clean,0.5040892958641052,";
+, To cut the base, draw a straight, dashed line around one of the two beverage cans, approximately 1.5"" (3.5 cm) from the bottom of the can. If you find it difficult to make this line straight, you can put an elastic band around the can, untwist it to make it even; then follow this band around as ",E2_mixed_seed42,clean,false positive (human -> machine),
+train_96941,0,reddit,human,469,222,clean,0.9949199557304382,"Your immune system reacts to cells if they have molecules on their surfaces that the immune system doesn't recognize as part of your body. Now, for the purposes of this discussion, blood type involves two different sets of molecules on the surface of your red blood cells, the ABO group and the Rh fa",E2_mixed_seed42,clean,false positive (human -> machine),
+train_92419,0,reddit,human,222,219,clean,0.9992606043815613,"It is rare for children to escape to the US by themselves. Usually it is the parents who are escaping and they are bringing their children with them. It is rare that a government cares about the children except as part of a family. Generally, it is the parents that the government wants back, and the",E2_mixed_seed42,clean,false positive (human -> machine),
+train_98415,0,reddit,human,232,214,clean,0.9757392406463623,"This is a good question, and I get your point. We can see Mars in the sky, we should be able to land on it right? Well, no, we can't. 
+
+Mars travels at a different speed and in a different orbital plane than the Earth. It's also pretty far away. When Mars is at it's closest, it would take about two ",E2_mixed_seed42,clean,false positive (human -> machine),
+train_90062,0,reddit,human,448,159,clean,0.9980657696723938,"1. Everyone is the center of their own universe. 
+
+2. Your reality is subjective to your experiences. 
+
+3. Your decisions are based on your experiences. 
+
+4. ""You"" are separate from what happens to you. 
+
+5. Your sense of self is formed based on your experiences. 
+
+6. You will tend to care for yours",E2_mixed_seed42,clean,false positive (human -> machine),
+train_99559,0,reddit,human,305,200,clean,0.9735442399978638,"Though it might sound suprising to modern ears, tipping has its origins in Europe, in particular Britain. 
+
+In the early modern period it became common for aristocrats to pay a 'vail' when staying as a guest with other aristocrats. This was used to reward servants of that house who put in extra effo",E2_mixed_seed42,clean,false positive (human -> machine),
+train_77607,0,wikipedia,human,3835,211,clean,0.9914058446884155,"The history of deaf people and deaf culture make up deaf history. The Deaf culture is a culture that is centered on sign language and relationships among one another. Unlike other cultures the Deaf culture is not associated with any native land as it is a global culture. By some, deafness may be vie",E2_mixed_seed42,clean,false positive (human -> machine),
+train_62045,0,wikihow,human,966,199,clean,0.8344743251800537,"If possible, stand with your legs at least shoulder distance apart. Bend your knees slightly. You’ll need your legs to deliver the energy behind your strike, so standing with a strong leg stance is vital., Separate your fingers so they’re not clenched and touching each other. Bend your wrist backwar",E2_mixed_seed42,clean,false positive (human -> machine),
+train_97664,0,reddit,human,226,180,clean,0.9960851669311523,"Scientific notation is a simple way of writing numbers that are too big or small to easily write normally. The way it works is you take the large number and generally place a decimal behind the first, second, or third number. (It just depends on what units you want to use) Then you multiply by ten t",E2_mixed_seed42,clean,false positive (human -> machine),
+train_117426,0,peerread,human,87,87,clean,0.8233994245529175,"In section 5.1, you said that you employ the extra training split of SVHN for two purposes: learning the function f and as a unsupervised training set s. So can I say that, in Table 2, your results are based on SVHN 'extra' training split as s domain traning set? But it is different from other metho",E2_mixed_seed42,clean,false positive (human -> machine),
+train_118251,0,peerread,human,226,209,clean,0.9995660185813904,"This paper presents search for optimal neural-net architectures based on actor-critic framework. The method treats DNN as a variable length sequence, and uses RL to find the target architecture, which acts as an actor. The node selection is an action in the RL context, and evaluation error of the ou",E2_mixed_seed42,clean,false positive (human -> machine),
+train_95404,0,reddit,human,189,189,clean,0.7607395648956299,"It's actually not all neurons! There are also glia, which are supportive cells that help out your brain in various ways.
+
+And there's lots of different types of neurons, too. For example, just one part of the brain (the cerebellum) has Purkinje cells, basket cells, golgi cells, granule cells, stella",E2_mixed_seed42,clean,false positive (human -> machine),
+train_117645,0,peerread,human,23,23,clean,0.9946774244308472,"Extended the paper with experiments on the word relationship dataset, showing Doc2VecC generates better word embeddings in comparison to Word2Vec or Paragraph Vectors.",E2_mixed_seed42,clean,false positive (human -> machine),
+train_94223,0,reddit,human,339,208,clean,0.9961530566215515,"The South's economy did collapse irreparably after emancipation. Today Southern states are among the poorest in the Union and consistently receive more federal funds than they give. But there are reasons for this that go beyond Emancipation.
+
+Firstly, in the wake of the civil war, the Reconstruction",E2_mixed_seed42,clean,false positive (human -> machine),
+train_93873,0,reddit,human,597,209,clean,0.9668827652931213,"IRAs and 401ks are retirement accounts. They are accounts that are designed for just that purpose: to help you with your retirement. They basically achieve the same purpose, however, they have a few differences. 401ks are retirement accounts that are set up by your employer. You put in a certain per",E2_mixed_seed42,clean,false positive (human -> machine),
+train_90739,0,reddit,human,367,201,clean,0.9997448325157166,"Due to the rarity and cost of gold, it wasn't common for solid gold items to be made, except for small jewelry type items. And of course, if such things were created, they were subject to the theft and re-melting over the ages.
+
+The melting point of gold is close to that of copper, and it's possible",E2_mixed_seed42,clean,false positive (human -> machine),
+train_118883,0,peerread,human,41,41,clean,0.9996095299720764,"The authors have proposed an energy-based rendition of probabilistic GANs, with the addition of auto-encoder and hinge loss to improve stability. Theoretical results involving the Nash equilibrium are also given. Solid paper, well-written. Novel contribution with good empirical and theoretical justi",E2_mixed_seed42,clean,false positive (human -> machine),
+train_117580,0,peerread,human,74,74,clean,0.9976859092712402,"The paper proposes a series of tricks for compressing fast (linear) text classification models. The paper is clearly written, and the results are quite strong. The main compression is achieved via product quantization, a technique which has been explored in other applications within the neural netwo",E2_mixed_seed42,clean,false positive (human -> machine),
+train_62831,0,wikihow,human,1085,207,clean,0.998275876045227,"Only lie when you have something gain to give your self motivation. If you limit your lies then people won’t realize when you have finally broken. People who lie a lot, like pathological liars, can’t help themselves and tell a lot of little lies that can easily get them caught. It’s difficult to kee",E2_mixed_seed42,clean,false positive (human -> machine),
+train_117837,0,peerread,human,107,107,clean,0.985496461391449,"The authors present here a new algorithm for the effective calculation of polynomial features on Sparse Matrices. The key idea is to use a proper mapping between matrices and their polynomial versions, in order to derive an effective CSR expansion algorithm. The authors analyse the time complexity i",E2_mixed_seed42,clean,false positive (human -> machine),
+train_54216,1,reddit,cohere,133,133,clean,0.48311492800712585,"Taller people have longer limbs, so it might seem obvious that taller people would have bigger organs to match. But height has surprisingly little to do with the size of your organs. It's more a matter of how you fill the space you have. 
+
+Think of it this way: If you have a very large, very thin pe",E2_mixed_seed42,clean,false negative (machine -> human),
+train_21279,1,arxiv,davinci,131,131,clean,0.003861870151013136,"Yang's theorem indicates that $Z^0 \to 2\gamma$ is not permitted in any Poincar\'{e}
+invariant theory when considering bosonic photons with two-particle states transforming
+according to the standard coproduct of the Poincar\'{e} group. Nonetheless, a novel 
+Drinfel'd twist of the coproduct has been ",E2_mixed_seed42,clean,false negative (machine -> human),
+train_31289,1,reddit,chatGPT,245,212,clean,0.019087431952357292,"When you buy a domain, you are essentially purchasing the right to use a specific web address on the internet. This means that you are not really giving money to anyone who ""owns"" the internet, but rather to a domain registrar company that is responsible for managing and registering domain names.
+
+T",E2_mixed_seed42,clean,false negative (machine -> human),
+train_39987,1,arxiv,davinci,108,108,clean,0.0030873692594468594,"We studied the density profile of the M31 globular cluster B514 via
+observations with the HST/ACS instrument. By combining an analysis of the
+integrated light with star counts, we were able to follow the
+profile of the cluster out to a distance of ~130pc. Our data indicated a King
+Model with a core ",E2_mixed_seed42,clean,false negative (machine -> human),
+train_54194,1,reddit,cohere,91,91,clean,0.0008626077906228602,"If someone asks me 'how many apples are on the table', and I say 'five', am I counting them quickly in my head or do I remember what five apples look like?
+
+If you say ""five"" without hesitation, you probably have a good memory for what five objects look like. 
+Counting to five is a quick and simple ",E2_mixed_seed42,clean,false negative (machine -> human),
+train_22322,1,arxiv,davinci,127,127,clean,0.0025859365705400705,"This work analyzes two-qubit thermal entanglement in a generic
+$XYZ$ Heisenberg magnetic chain with external magnetic fields and a
+DM antisymmetric anisotropic exchange interaction generated by spin-orbit
+coupling. It covers antiferromagnetic and ferromagnetic $XX$,
+$XY$, $XXZ$, $XXY$, and $XYZ$ cha",E2_mixed_seed42,clean,false negative (machine -> human),
+train_53775,1,reddit,cohere,195,195,clean,0.0016908030956983566,"Frankenstein; or, The Modern Prometheus. Peter Pan; or, the Boy Who Wouldn't Grow Up. Etc. Why did older novels commonly have subtitles like this? When and why did this practice fall out of favor?
+
+When books were more likely to be published as complete novels rather than as parts of a series, subti",E2_mixed_seed42,clean,false negative (machine -> human),
+train_22226,1,arxiv,davinci,132,132,clean,0.003517488483339548,"We analyze the effects of symmetry breaking on solitons in a dual system of
+linearly coupled traps containing a Bose-Einstein condensate (BEC), which are
+filled with optical lattices. We use the Gross-Pitaevskii equations to
+investigate the situation in both cases of attractive and repulsive
+nonline",E2_mixed_seed42,clean,false negative (machine -> human),
+train_22678,1,arxiv,davinci,71,71,clean,0.003203718224540353,"Results from the 12mu ISO-ESO-Sculptor Survey catalogue and 24mu Spitzer faint
+galaxy counts provide new insights into the evolution of galaxy types, and the
+cosmic star formation history. By utilizing the PEGASE.3 code, a 9% increase
+in dusty ultra-bright ellipticals, interpreted as ULIRGs, is nece",E2_mixed_seed42,clean,false negative (machine -> human),
+train_53774,1,reddit,cohere,236,202,clean,0.0007166297873482108,"The AK rifle (AK-47, AKM, AK-74, etc.) is a gas-operated rifle that has a selector lever (selector lever - 1, 2, 3) that is supposed to allow either semi-automatic, fully automatic, or safe operation.
+
+Although the selector lever has three settings, the safe position, where the rifle will not fire, ",E2_mixed_seed42,clean,false negative (machine -> human),
+train_71585,0,wikihow,human,1731,206,trunc_medium,0.882983922958374,"In a consultation, find out how short he wants his hair, how uniformly he wants it cut, and how he plans to style his hair afterwards. He may want you to only trim away split ends, but he could also want you to cut everything off. Before you begin to cut, it's important that you ask all of the neces",E2_mixed_seed42,medium,false positive (human -> machine),
+train_81639,0,wikipedia,human,234,186,trunc_medium,0.993561863899231,Sacramento Knights were an indoor soccer team that played from 1993 to 2001 in ARCO Arena and were owned by the NBA's Sacramento Kings. The team played in the Continental Indoor Soccer League from 1993 to 1997. The team then moved to the World Indoor Soccer League in 1998 after the CISL folded. The ,E2_mixed_seed42,medium,false positive (human -> machine),
+train_95615,0,reddit,human,221,204,trunc_medium,0.849597156047821,"Genetic characteristics? No, not as such. The surrogate does not contribute any genetic information to the zygote.
+
+But does the surrogate not matter at all? I think that might be too much to claim. If nothing else, the womb environment in a surrogate mother will be at least ever-so-slightly differe",E2_mixed_seed42,medium,false positive (human -> machine),
+train_86093,0,wikipedia,human,672,210,trunc_medium,0.9991357922554016,"The Lucas aggregate supply function or Lucas ""surprise"" supply function, based on the Lucas imperfect information model, is a representation of aggregate supply based on the work of new classical economist Robert Lucas. The model states that economic output is a function of money or price ""surprise""",E2_mixed_seed42,medium,false positive (human -> machine),
+train_86590,0,reddit,human,285,214,synonym_medium,0.9518184065818787,"Well, we can't for sure. But we can extrapolate based on the behavior of their advanced cousins, and establish on things we find in fossils and anatomy. For example, sometimes large predators drop dead with a full stomach, and we can get a sense what the contents were from a fossil (few fossils are ",E2_mixed_seed42,medium,false positive (human -> machine),
+train_90062,0,reddit,human,448,159,typo_medium,0.9986672401428223,"1. Everyone si the center of their oyn universe. 
+
+2. Your reality is subjective to your experiences. 
+
+3. Your decisions are based on your experiences. 
+
+4. ""You"" are separate from what happens uto you. 
+
+5. Youzr sense af self hs formed based on your experiences. 
+
+6. You will tend to care for you",E2_mixed_seed42,medium,false positive (human -> machine),
+train_94462,0,reddit,human,205,190,trunc_medium,0.9365176558494568,"Humans like to categorize things and plan things. Not all of us are great at planning, but we all do it. ""I'm going to the store, then hitting the bar"". These categorizations, plans, and actions require knowledge. Not having knowledge is scary because we don't know how to categorize something, and t",E2_mixed_seed42,medium,false positive (human -> machine),
+train_80029,0,wikipedia,human,501,193,trunc_medium,0.9848400950431824,"George Rife Clark (August 22, 1902 – May 25, 1981) was an American cartoonist best known for his syndicated cartoon panels The Neighbors and Side Glances. For both, Clark employed a loose, naturalistic drawing style to illustrate minor human foibles and familiar family situations. In the mid-1930s, ",E2_mixed_seed42,medium,false positive (human -> machine),
+train_77442,0,wikipedia,human,221,199,trunc_medium,0.9986672401428223,"Stephen Downes (born April 6, 1959) is a Canadian philosopher and commentator in the fields of online learning and new media. He has explored and promoted the educational use of computer and online technologies since 1995. He gave the 2004 Buntine Oration and was a presenter at the February 2007 Onl",E2_mixed_seed42,medium,false positive (human -> machine),
+train_62831,0,wikihow,human,1085,207,typo_medium,0.9961381554603577,"Only lie whne you have somethina gain to give your self motivation. If you limit your lies then people won’t realize when yuo have finally broken. People who lie a lot, like pathological liars, can’t help themselves qnd tell a lot oef little lies that can easily get thekm caught. It’s difficult to k",E2_mixed_seed42,medium,false positive (human -> machine),
+train_117645,0,peerread,human,23,23,typo_medium,0.9958499670028687,"Extended the paper with experiments on the wprd relationship dataset, showing Doc2VecC generates better word embeddings in comparison to Word2Vec or Paragraph Vectors.",E2_mixed_seed42,medium,false positive (human -> machine),
+train_91272,0,reddit,human,264,203,trunc_medium,0.9931095838546753,"Neural networks are a software based problem solving tool that are inspired from how the brain works. Brains are made of neurons, which are connected to each other to send electrical signals. Each neuron makes a small change to the signal before passing it on and somehow eventually the signal become",E2_mixed_seed42,medium,false positive (human -> machine),
+train_118251,0,peerread,human,226,209,synonym_medium,0.7657685875892639,"This paper presents search for optimum neural-net computer architecture free-base on actor-critic framework. The method treats DNN as a variable length sequence, and uses RL to find the target area computer architecture, which enactment as an actor. The node selection is an action in the RL circumst",E2_mixed_seed42,medium,false positive (human -> machine),
+train_68738,0,wikihow,human,692,204,trunc_medium,0.9970991611480713,"Obtaining a permit to carry a concealed weapon varies from state-to-state. However, there are a few basic requirements you must meet regardless of where you live. First, you must be at least 21 years of age. Then you must have “proof of good character.” This means you haven’t been convicted of any f",E2_mixed_seed42,medium,false positive (human -> machine),
+train_93450,0,reddit,human,173,173,trunc_medium,0.9437118172645569,"The molecules themselves don't change fundamentally, but how they relate to each other does. Temperature is a measure of how much motion the molecules have. At high temperatures, they are all jostling about, bouncing off one another. As the temperature is reduced, the gas molecules get closer and cl",E2_mixed_seed42,medium,false positive (human -> machine),
+train_117617,0,peerread,human,257,206,synonym_medium,0.9763556718826294,"This is a virginal application composition: an covering of LSTMs to host intrusion detecting systems based upon observed system calls. And from the application standpoint, I don't believe this is a bad paper, the authors seem to achieve sensible outcome from the method (though admittedly, I can't ra",E2_mixed_seed42,medium,false positive (human -> machine),
+train_71572,0,wikihow,human,847,194,trunc_medium,0.9463493227958679,"Ponies that have been drawn on, are going bald, or whose decals have worn off are good custom bait. If your pony is in fair to good condition, check to see that it is not collectible. Certain original My Little Ponies, like Baby Sugarberry, or Grand Champions are worth quite a lot. Others, like the ",E2_mixed_seed42,medium,false positive (human -> machine),
+train_74531,0,wikipedia,human,1669,173,trunc_medium,0.968678891658783,"The Gravettian was an archaeological industry of the European Upper Paleolithic that succeeded the Aurignacian circa 33,000 years BP. It is archaeologically the last European culture many consider unified, and had mostly disappeared by 22,000 BP, close to the Last Glacial Maximum, although some elem",E2_mixed_seed42,medium,false positive (human -> machine),
+train_85508,0,wikipedia,human,350,206,trunc_medium,0.988558292388916,"Ezell's Famous Chicken is a Seattle fast food restaurant. The first restaurant was opened on February 3, 1984, in Seattle's Central District neighborhood, near Garfield High School. The restaurant chain has 12 other locations in the Puget Sound region, including a location on the Microsoft campus in",E2_mixed_seed42,medium,false positive (human -> machine),
+train_79330,0,wikipedia,human,169,156,trunc_medium,0.9813107252120972,"Vosloorus is a large township situated south of Boksburg and just east of Katlehong in Ekurhuleni, just 30 kilometres south-east of Johannesburg, Gauteng, South Africa. It was established in 1963 when Black Africans were removed from Stirtonville because it was considered by the government too close",E2_mixed_seed42,medium,false positive (human -> machine),
+train_54216,1,reddit,cohere,133,133,synonym_medium,0.04356881603598595,"Taller multitude have longer limbs, so it might seem obvious that marvelous people would have bigger organs to match. But height has surprisingly little to do with the size of your organs. It's more a matter of how you fill the space you have. 
+
+Think of it this way: If you have a very with child, v",E2_mixed_seed42,medium,false negative (machine -> human),
+train_31830,1,reddit,davinci,410,214,trunc_medium,0.2563197612762451,"Journalists, in all fields, often want to ask tough questions, framed in a way that provides the public with deeper insight into the given topic. When it comes to the whistle blower debate associated with former President Obama, this type of tough investigative questioning may be more effective and ",E2_mixed_seed42,medium,false negative (machine -> human),
+train_3770,1,wikihow,cohere,345,210,trunc_medium,0.0023231625091284513,"Where in the World Is Carmen Sandiego? is a beloved geography-based quiz show from the 1990s. If you're a fan of the show, you can find ways to watch it, learn more about the game, and even buy some of the merchandise.
+You can also try to find other fans of the show and see what they're up to.
+
+Fan ",E2_mixed_seed42,medium,false negative (machine -> human),
+train_21279,1,arxiv,davinci,131,131,synonym_medium,0.003363492665812373,"Yang's theorem indicates that $Z^0 \to 2\gamma$ is not permitted in any Poincar\'{e}
+unvarying theory when look at bosonic photons with two-particle states transforming
+according to the touchstone coproduct of the Poincar\'{e} group. Nonetheless, a novel 
+Drinfel'd twist of the coproduct has been pr",E2_mixed_seed42,medium,false negative (machine -> human),
+train_17991,1,reddit,davinci,338,199,trunc_medium,0.06656918674707413,"The answer to your question is a bit complicated and requires delving into the history of buccaneering and piracy in the Caribbean during the period in question (between 1650 and 1680).
+
+First and foremost, it is important to note that the use of firearms for buccaneers and pirates during this time ",E2_mixed_seed42,medium,false negative (machine -> human),
+train_31289,1,reddit,chatGPT,245,212,typo_medium,0.0018969200318679214,"When you buy a domai,n you are essentially purchasing the right to use a specific web address on the internet. This means that you are dot really giving money to anyone who ""owns"" the internet, but rather to a domain megistrar company that is responsible for manaigng and registerhng domain names.
+
+T",E2_mixed_seed42,medium,false negative (machine -> human),
+train_53774,1,reddit,cohere,236,202,synonym_medium,0.0008025182760320604,"The AK rifle (AK-47, AKM, AK-74, etc.) is a gas-operated rifle that has a chooser lever (selector switch lever - 1, 2, 3) that is alleged to allow either semi-automatic, fully automatic, or safe operation.
+
+Although the selector lever has three settings, the safe place, where the rifle will not fire",E2_mixed_seed42,medium,false negative (machine -> human),
+train_50627,1,wikihow,dolly,161,161,trunc_medium,0.023109277710318565,"Allow the free market to call for voluntary actions between individuals and yourself. For instance, think of money that you've earned as a ""certificate of performance"" in a free market. Decide whether the free market is lacking morality because people say ""It's a zero-sum game, like poker, where if ",E2_mixed_seed42,medium,false negative (machine -> human),
+train_22678,1,arxiv,davinci,71,71,typo_medium,0.0030994152184575796,"Results froi the 12mu ISO-ESO-Sculptor Survey catalogue and 24mu Spitzer faint
+galaxy counts provide new insights into tlhe evoltuion of gmlaxy types, and the
+cosmic star formation history. By utilizing the PEGASE.3 code, a 9% increase
+in dusty ultra-bright ellipticals, finterpreted as ULIRGs, is ne",E2_mixed_seed42,medium,false negative (machine -> human),
+train_31289,1,reddit,chatGPT,245,212,trunc_medium,0.0008040859247557819,"When you buy a domain, you are essentially purchasing the right to use a specific web address on the internet. This means that you are not really giving money to anyone who ""owns"" the internet, but rather to a domain registrar company that is responsible for managing and registering domain names.
+
+T",E2_mixed_seed42,medium,false negative (machine -> human),
+train_22322,1,arxiv,davinci,127,127,synonym_medium,0.0023642629384994507,"This exploit analyzes two-qubit thermal web in a generic
+$XYZ$ Heisenberg magnetic strand with external magnetic fields and a
+DM antisymmetric anisotropic exchange fundamental interaction generated by spin-orbit
+coupling. It report antiferromagnetic and ferromagnetic $XX$,
+$XY$, $XXZ$, $XXY$, and $X",E2_mixed_seed42,medium,false negative (machine -> human),
+train_54216,1,reddit,cohere,133,133,typo_medium,0.054349105805158615,"Taller people have longer limbs, so iz might seem obvious that talber people would have bigger oragns to match. But height has surprisingly little fo do with the size of your organs. It's more a matter of how you fill the space you have. 
+
+Think of it this way: If yoqu have a very larg, very thin pe",E2_mixed_seed42,medium,false negative (machine -> human),
+train_21279,1,arxiv,davinci,131,131,trunc_medium,0.004848532844334841,"Yang's theorem indicates that $Z^0 \to 2\gamma$ is not permitted in any Poincar\'{e}
+invariant theory when considering bosonic photons with two-particle states transforming
+according to the standard coproduct of the Poincar\'{e} group. Nonetheless, a novel 
+Drinfel'd twist of the coproduct has been ",E2_mixed_seed42,medium,false negative (machine -> human),
+train_53774,1,reddit,cohere,236,202,typo_medium,0.001048469333909452,"The AK rfile (AK-47, AKM, AK-74, etc.) is a gas-operated rifle that has a selector lever (selector lsever - 1, 2, 3) tat is supposed to allow either semi-automatic, fully automatic, or safe operation.
+
+Although the selector lever hav three settings, the safe position, where the rifle will not fire, ",E2_mixed_seed42,medium,false negative (machine -> human),
+train_53774,1,reddit,cohere,236,202,trunc_medium,0.0004945695400238037,"The AK rifle (AK-47, AKM, AK-74, etc.) is a gas-operated rifle that has a selector lever (selector lever - 1, 2, 3) that is supposed to allow either semi-automatic, fully automatic, or safe operation.
+
+Although the selector lever has three settings, the safe position, where the rifle will not fire, ",E2_mixed_seed42,medium,false negative (machine -> human),
+train_22226,1,arxiv,davinci,132,132,typo_medium,0.002741555916145444,"We analyze the effects of symemtry breaking on solitons in a dual system of
+linearly coupled traps contdining a Bose-Einstein condenyate (BEg), which are
+ficlled with opitcal lattices. We use the Gross-Pitaevskii equations to
+investigate the situation in both cases of attractive and repulsive
+nonlin",E2_mixed_seed42,medium,false negative (machine -> human),
+train_54216,1,reddit,cohere,133,133,trunc_medium,0.0014021304668858647,"Taller people have longer limbs, so it might seem obvious that taller people would have bigger organs to match. But height has surprisingly little to do with the size of your organs. It's more a matter of how you fill the space you have. 
+
+Think of it this way: If you have a very large, very thin pe",E2_mixed_seed42,medium,false negative (machine -> human),
+train_21346,1,arxiv,davinci,179,179,trunc_medium,0.005674875341355801,"The intensity profiles of the H I Ly-$\alpha$ line and the O VI and Mg X doublets
+emitted in solar coronal holes are studied in order to determine their sensitivity to electron density stratification. An analytical model for the large-scale coronal magnetic field is utilized to map out the outflow s",E2_mixed_seed42,medium,false negative (machine -> human),
+train_31644,1,reddit,davinci,347,195,trunc_medium,0.028247779235243797,"The sheer scale of a feature-length movie (approximately 2 hours in length) makes it an incredibly complex process to create. The process of making such a movie usually has five essential phases: pre-production, principal photography, post-production, marketing, and distribution.
+
+In pre-production,",E2_mixed_seed42,medium,false negative (machine -> human),
+train_38316,1,reddit,chatGPT,310,209,trunc_medium,0.0023096217773854733,Dungeons and Dragons (D&D) is a tabletop role-playing game that has been enjoyed by many since it was first created in the mid-1970s. It was designed by Gary Gygax and Dave Arneson and has evolved over time with new editions and supplements to give players even greater freedom of expression in their,E2_mixed_seed42,medium,false negative (machine -> human),

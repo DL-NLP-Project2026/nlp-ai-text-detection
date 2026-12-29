@@ -1,0 +1,7 @@
+,words,P(machine) E1,P(machine) E2
+clean,200,0.003,0.0
+typo_medium,200,0.002,0.0
+typo_heavy,200,0.002,0.0
+synonym_medium,201,0.002,0.0
+trunc_medium,64,0.999,0.009
+trunc_heavy,32,0.999,0.016

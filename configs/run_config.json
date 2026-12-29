@@ -1,0 +1,122 @@
+{
+  "data": {
+    "dataset": "SemEval-2024 Task 8, Subtask A, English monolingual",
+    "source": "Hugging Face mirror d0rj/SemEval2024-task8, config subtaskA_monolingual",
+    "labels": {
+      "0": "human-written",
+      "1": "machine-generated"
+    },
+    "sample_size": 20000,
+    "split": {
+      "train": 14000,
+      "val": 3000,
+      "test": 3000
+    },
+    "split_seed": 42,
+    "stratified_by": [
+      "label",
+      "source",
+      "generator"
+    ],
+    "hold_out": "4,936 cleaned BLOOMz texts from the official dev split",
+    "input_window_tokens": 256,
+    "min_words": 20,
+    "near_duplicate_cosine": 0.9
+  },
+  "conditions": {
+    "clean": null,
+    "typo_light": 0.05,
+    "typo_medium": 0.1,
+    "typo_heavy": 0.2,
+    "synonym_light": 0.1,
+    "synonym_medium": 0.2,
+    "synonym_heavy": 0.3,
+    "trunc_light": 128,
+    "trunc_medium": 64,
+    "trunc_heavy": 32,
+    "seeding": "random.Random(f'{SEED}-{condition}-{uid}')"
+  },
+  "B0": {
+    "features": "TF-IDF word 1-2-grams + char_wb 3-5-grams, 100k each, sublinear tf, min_df 2",
+    "classifier": "LogisticRegression",
+    "C_grid": [
+      0.1,
+      1,
+      10
+    ],
+    "C_chosen": 10
+  },
+  "B1": {
+    "scorer": "gpt2 (small)",
+    "score": "mean token log-likelihood",
+    "threshold": "best validation macro-F1 over 197 quantiles"
+  },
+  "RoBERTa": {
+    "checkpoint": "FacebookAI/roberta-base",
+    "head": "2-class classification head",
+    "parameters": 124647170,
+    "trainable": "all layers",
+    "loss": "cross-entropy",
+    "optimizer": "AdamW",
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "batch_size": 16,
+    "max_epochs": 3,
+    "warmup": 0.06,
+    "schedule": "linear",
+    "fp16": true,
+    "grad_clip": 1.0,
+    "early_stopping_patience": 1,
+    "checkpoint_selection": "best clean validation macro-F1",
+    "decision_threshold": 0.5
+  },
+  "E2_mixed_training": {
+    "rule": "each training text kept clean with p = 0.5, otherwise replaced by one of the 9 degraded versions chosen at random",
+    "seed": "random.Random(f'{SEED}-mix-{uid}')"
+  },
+  "runs": [
+    {
+      "run_id": "E1_clean_seed42",
+      "seed": 42,
+      "selected_epoch": 1,
+      "val_macro_f1": 0.9717,
+      "note": "original run; checkpoint on Drive was replaced by the Checkpoint 1 rerun (selected epoch 3, val 0.9840)"
+    },
+    {
+      "run_id": "E2_mixed_seed42",
+      "seed": 42,
+      "selected_epoch": 2,
+      "val_macro_f1": 0.9873
+    },
+    {
+      "run_id": "E1_clean_seed13",
+      "seed": 13,
+      "selected_epoch": 3,
+      "val_macro_f1": 0.9887
+    },
+    {
+      "run_id": "E2_mixed_seed13",
+      "seed": 13,
+      "selected_epoch": 2,
+      "val_macro_f1": 0.991
+    },
+    {
+      "run_id": "E1_clean_seed2024",
+      "seed": 2024,
+      "selected_epoch": 1,
+      "val_macro_f1": 0.976
+    },
+    {
+      "run_id": "E2_mixed_seed2024",
+      "seed": 2024,
+      "selected_epoch": 1,
+      "val_macro_f1": 0.9867
+    }
+  ],
+  "statistics": {
+    "bootstrap_resamples_main": 1000,
+    "bootstrap_resamples_extensions": 2000,
+    "type": "paired bootstrap over test texts; hierarchical bootstrap over seeds and texts in the extensions"
+  },
+  "hardware": "Google Colab, NVIDIA Tesla T4 (16 GB), about 3.5 min per RoBERTa epoch on 14,000 texts"
+}

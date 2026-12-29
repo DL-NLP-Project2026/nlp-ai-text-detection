@@ -1,0 +1,1603 @@
+{
+  "reproduction_check": [
+    {
+      "model": "B0",
+      "clean (recomputed)": 0.875,
+      "clean (paper)": 0.875,
+      "BLOOMz (recomputed)": 0.5244,
+      "BLOOMz (paper)": 0.524
+    },
+    {
+      "model": "B1",
+      "clean (recomputed)": 0.7859,
+      "clean (paper)": 0.786,
+      "BLOOMz (recomputed)": 0.4481,
+      "BLOOMz (paper)": 0.448
+    },
+    {
+      "model": "E1",
+      "clean (recomputed)": 0.9814,
+      "clean (paper)": 0.981,
+      "BLOOMz (recomputed)": 0.8146,
+      "BLOOMz (paper)": 0.815
+    },
+    {
+      "model": "E2",
+      "clean (recomputed)": 0.9878,
+      "clean (paper)": 0.988,
+      "BLOOMz (recomputed)": 0.7039,
+      "BLOOMz (paper)": 0.704
+    }
+  ],
+  "E1_seed42_retrained": {
+    "original_clean": 0.9756578791610437,
+    "retrained_clean": 0.9843312006356421,
+    "original_bloomz": 0.8086287123548903,
+    "retrained_bloomz": 0.8029905327310893
+  },
+  "A_unseen": {
+    "table": [
+      {
+        "condition": "typo_extreme",
+        "group": "new level",
+        "B0 macro-F1": "0.852",
+        "B0 FPR": 0.057,
+        "B1 macro-F1": "0.334",
+        "B1 FPR": 0.0,
+        "E1 macro-F1": "0.820 \u00b1 0.042",
+        "E1 FPR": 0.002,
+        "E2 macro-F1": "0.980 \u00b1 0.006",
+        "E2 FPR": 0.023
+      },
+      {
+        "condition": "synonym_extreme",
+        "group": "new level",
+        "B0 macro-F1": "0.812",
+        "B0 FPR": 0.046,
+        "B1 macro-F1": "0.338",
+        "B1 FPR": 0.001,
+        "E1 macro-F1": "0.906 \u00b1 0.019",
+        "E1 FPR": 0.002,
+        "E2 macro-F1": "0.979 \u00b1 0.008",
+        "E2 FPR": 0.008
+      },
+      {
+        "condition": "trunc_96",
+        "group": "new level",
+        "B0 macro-F1": "0.824",
+        "B0 FPR": 0.241,
+        "B1 macro-F1": "0.711",
+        "B1 FPR": 0.138,
+        "E1 macro-F1": "0.929 \u00b1 0.007",
+        "E1 FPR": 0.133,
+        "E2 macro-F1": "0.955 \u00b1 0.006",
+        "E2 FPR": 0.066
+      },
+      {
+        "condition": "trunc_16",
+        "group": "new level",
+        "B0 macro-F1": "0.591",
+        "B0 FPR": 0.677,
+        "B1 macro-F1": "0.442",
+        "B1 FPR": 0.046,
+        "E1 macro-F1": "0.662 \u00b1 0.039",
+        "E1 FPR": 0.57,
+        "E2 macro-F1": "0.803 \u00b1 0.018",
+        "E2 FPR": 0.185
+      },
+      {
+        "condition": "word_drop",
+        "group": "new type",
+        "B0 macro-F1": "0.867",
+        "B0 FPR": 0.119,
+        "B1 macro-F1": "0.371",
+        "B1 FPR": 0.003,
+        "E1 macro-F1": "0.638 \u00b1 0.053",
+        "E1 FPR": 0.62,
+        "E2 macro-F1": "0.686 \u00b1 0.087",
+        "E2 FPR": 0.548
+      },
+      {
+        "condition": "sentence_shuffle",
+        "group": "new type",
+        "B0 macro-F1": "0.876",
+        "B0 FPR": 0.114,
+        "B1 macro-F1": "0.757",
+        "B1 FPR": 0.086,
+        "E1 macro-F1": "0.937 \u00b1 0.028",
+        "E1 FPR": 0.12,
+        "E2 macro-F1": "0.943 \u00b1 0.025",
+        "E2 FPR": 0.103
+      },
+      {
+        "condition": "lower_no_punct",
+        "group": "new type",
+        "B0 macro-F1": "0.849",
+        "B0 FPR": 0.075,
+        "B1 macro-F1": "0.531",
+        "B1 FPR": 0.003,
+        "E1 macro-F1": "0.898 \u00b1 0.012",
+        "E1 FPR": 0.075,
+        "E2 macro-F1": "0.902 \u00b1 0.012",
+        "E2 FPR": 0.042
+      },
+      {
+        "condition": "ocr_noise",
+        "group": "new type",
+        "B0 macro-F1": "0.871",
+        "B0 FPR": 0.107,
+        "B1 macro-F1": "0.359",
+        "B1 FPR": 0.001,
+        "E1 macro-F1": "0.961 \u00b1 0.014",
+        "E1 FPR": 0.008,
+        "E2 macro-F1": "0.983 \u00b1 0.003",
+        "E2 FPR": 0.023
+      },
+      {
+        "condition": "homoglyph",
+        "group": "new type",
+        "B0 macro-F1": "0.868",
+        "B0 FPR": 0.099,
+        "B1 macro-F1": "0.338",
+        "B1 FPR": 0.0,
+        "E1 macro-F1": "0.962 \u00b1 0.014",
+        "E1 FPR": 0.013,
+        "E2 macro-F1": "0.979 \u00b1 0.005",
+        "E2 FPR": 0.03
+      }
+    ],
+    "gain_stats": {
+      "seen (paper, RQ1)": {
+        "mean": 0.036404296486859646,
+        "sd_over_seeds": 0.012804896417118808,
+        "t_ci_low": 0.004595170402432319,
+        "t_ci_high": 0.06821342257128697,
+        "p_t_greater_0": 0.019426521849575534,
+        "seeds_positive": "3/3",
+        "mean_within_seed_boot_sd": 0.0025774778072452397,
+        "hier_ci_low": 0.025469700696262046,
+        "hier_ci_high": 0.04935629533684404
+      },
+      "unseen: all 9": {
+        "mean": 0.051492176603831465,
+        "sd_over_seeds": 0.02659490100015217,
+        "t_ci_low": -0.014573219910094408,
+        "t_ci_high": 0.11755757311775733,
+        "p_t_greater_0": 0.03929031510347198,
+        "seeds_positive": "3/3",
+        "mean_within_seed_boot_sd": 0.0029128996136258724,
+        "hier_ci_low": 0.02329569326400314,
+        "hier_ci_high": 0.07068900684925089
+      },
+      "unseen: new levels": {
+        "mean": 0.09639145635110125,
+        "sd_over_seeds": 0.03093805643528857,
+        "t_ci_low": 0.01953706363289333,
+        "t_ci_high": 0.17324584906930918,
+        "p_t_greater_0": 0.01633287696103678,
+        "seeds_positive": "3/3",
+        "mean_within_seed_boot_sd": 0.004132006042238147,
+        "hier_ci_low": 0.06993045169552438,
+        "hier_ci_high": 0.12775431671548704
+      },
+      "unseen: new types": {
+        "mean": 0.015572752806015592,
+        "sd_over_seeds": 0.03051843549109782,
+        "t_ci_low": -0.06023924370010072,
+        "t_ci_high": 0.0913847493121319,
+        "p_t_greater_0": 0.23501424803633114,
+        "seeds_positive": "2/3",
+        "mean_within_seed_boot_sd": 0.002814625327599142,
+        "hier_ci_low": -0.015051806381382399,
+        "hier_ci_high": 0.04119271786734328
+      }
+    }
+  },
+  "B_shallow": [
+    {
+      "detector": "Length only (window)",
+      "test clean macro-F1": 0.5615,
+      "test AUROC": 0.5926,
+      "BLOOMz macro-F1": 0.2979,
+      "BLOOMz AUROC": 0.2513
+    },
+    {
+      "detector": "Length only (full text)",
+      "test clean macro-F1": 0.5671,
+      "test AUROC": 0.599,
+      "BLOOMz macro-F1": 0.6688,
+      "BLOOMz AUROC": 0.8492
+    },
+    {
+      "detector": "Surface features (8)",
+      "test clean macro-F1": 0.8207,
+      "test AUROC": 0.8904,
+      "BLOOMz macro-F1": 0.3438,
+      "BLOOMz AUROC": 0.2569
+    },
+    {
+      "detector": "Source only",
+      "test clean macro-F1": 0.4834,
+      "test AUROC": 0.5675,
+      "BLOOMz macro-F1": 0.4563,
+      "BLOOMz AUROC": 0.5105
+    },
+    {
+      "detector": "B0 TF-IDF",
+      "test clean macro-F1": 0.875,
+      "test AUROC": 0.9497,
+      "BLOOMz macro-F1": 0.5244,
+      "BLOOMz AUROC": 0.5993
+    },
+    {
+      "detector": "B1 GPT-2",
+      "test clean macro-F1": 0.7859,
+      "test AUROC": 0.8496,
+      "BLOOMz macro-F1": 0.4481,
+      "BLOOMz AUROC": 0.6283
+    },
+    {
+      "detector": "E1 RoBERTa clean",
+      "test clean macro-F1": 0.9814,
+      "test AUROC": 0.9988,
+      "BLOOMz macro-F1": 0.8146,
+      "BLOOMz AUROC": 0.9105
+    },
+    {
+      "detector": "E2 RoBERTa mixed",
+      "test clean macro-F1": 0.9878,
+      "test AUROC": 0.9989,
+      "BLOOMz macro-F1": 0.7039,
+      "BLOOMz AUROC": 0.8709
+    }
+  ],
+  "B_surface_coef": {
+    "type_token": -1.7124,
+    "newlines_per_100w": -1.5745,
+    "log_words": -0.5392,
+    "mean_sent_len": -0.1433,
+    "digit_ratio": -0.1282,
+    "upper_ratio": 0.0264,
+    "punct_ratio": 0.2244,
+    "mean_word_len": 0.8355
+  },
+  "B_length_matched": [
+    {
+      "set": "BLOOMz",
+      "model": "B0",
+      "full-set macro-F1": 0.5244,
+      "matched macro-F1": 0.4872,
+      "full-set AUROC": 0.5993,
+      "matched AUROC": 0.524,
+      "texts kept": 2846.0
+    },
+    {
+      "set": "BLOOMz",
+      "model": "B1",
+      "full-set macro-F1": 0.4481,
+      "matched macro-F1": 0.4627,
+      "full-set AUROC": 0.6283,
+      "matched AUROC": 0.7086,
+      "texts kept": 2846.0
+    },
+    {
+      "set": "BLOOMz",
+      "model": "E1",
+      "full-set macro-F1": 0.8146,
+      "matched macro-F1": 0.8395,
+      "full-set AUROC": 0.9105,
+      "matched AUROC": 0.9173,
+      "texts kept": 2846.0
+    },
+    {
+      "set": "BLOOMz",
+      "model": "E2",
+      "full-set macro-F1": 0.7039,
+      "matched macro-F1": 0.7404,
+      "full-set AUROC": 0.8709,
+      "matched AUROC": 0.8688,
+      "texts kept": 2846.0
+    },
+    {
+      "set": "BLOOMz",
+      "model": "Length only (window)",
+      "full-set macro-F1": 0.2979,
+      "matched macro-F1": 0.4772,
+      "full-set AUROC": 0.2513,
+      "matched AUROC": 0.4978,
+      "texts kept": 2846.0
+    },
+    {
+      "set": "test (clean)",
+      "model": "B0",
+      "full-set macro-F1": 0.875,
+      "matched macro-F1": 0.877,
+      "full-set AUROC": 0.9497,
+      "matched AUROC": 0.9515,
+      "texts kept": 2352.0
+    },
+    {
+      "set": "test (clean)",
+      "model": "B1",
+      "full-set macro-F1": 0.7859,
+      "matched macro-F1": 0.7762,
+      "full-set AUROC": 0.8496,
+      "matched AUROC": 0.8402,
+      "texts kept": 2352.0
+    },
+    {
+      "set": "test (clean)",
+      "model": "E1",
+      "full-set macro-F1": 0.9814,
+      "matched macro-F1": 0.9801,
+      "full-set AUROC": 0.9988,
+      "matched AUROC": 0.9988,
+      "texts kept": 2352.0
+    },
+    {
+      "set": "test (clean)",
+      "model": "E2",
+      "full-set macro-F1": 0.9878,
+      "matched macro-F1": 0.9878,
+      "full-set AUROC": 0.9989,
+      "matched AUROC": 0.999,
+      "texts kept": 2352.0
+    },
+    {
+      "set": "test (clean)",
+      "model": "Length only (window)",
+      "full-set macro-F1": 0.5615,
+      "matched macro-F1": 0.4887,
+      "full-set AUROC": 0.5926,
+      "matched AUROC": 0.5018,
+      "texts kept": 2352.0
+    }
+  ],
+  "B_bloomz_gap": [
+    {
+      "seed": 42,
+      "gap full set (E1 - E2)": 0.0713,
+      "gap length-matched (E1 - E2)": 0.0649
+    },
+    {
+      "seed": 13,
+      "gap full set (E1 - E2)": 0.1106,
+      "gap length-matched (E1 - E2)": 0.0845
+    },
+    {
+      "seed": 2024,
+      "gap full set (E1 - E2)": 0.1503,
+      "gap length-matched (E1 - E2)": 0.1481
+    }
+  ],
+  "B_length_probe": [
+    {
+      "true label": "human",
+      "length": "16",
+      "E1": 0.5696,
+      "E2": 0.198
+    },
+    {
+      "true label": "human",
+      "length": "24",
+      "E1": 0.501,
+      "E2": 0.1803
+    },
+    {
+      "true label": "human",
+      "length": "32",
+      "E1": 0.4615,
+      "E2": 0.1619
+    },
+    {
+      "true label": "human",
+      "length": "48",
+      "E1": 0.3565,
+      "E2": 0.1181
+    },
+    {
+      "true label": "human",
+      "length": "64",
+      "E1": 0.2383,
+      "E2": 0.0893
+    },
+    {
+      "true label": "human",
+      "length": "96",
+      "E1": 0.1384,
+      "E2": 0.0728
+    },
+    {
+      "true label": "human",
+      "length": "128",
+      "E1": 0.0746,
+      "E2": 0.0419
+    },
+    {
+      "true label": "human",
+      "length": "full",
+      "E1": 0.0219,
+      "E2": 0.0117
+    },
+    {
+      "true label": "machine",
+      "length": "16",
+      "E1": 0.9405,
+      "E2": 0.7848
+    },
+    {
+      "true label": "machine",
+      "length": "24",
+      "E1": 0.9656,
+      "E2": 0.8346
+    },
+    {
+      "true label": "machine",
+      "length": "32",
+      "E1": 0.9731,
+      "E2": 0.8705
+    },
+    {
+      "true label": "machine",
+      "length": "48",
+      "E1": 0.9857,
+      "E2": 0.9032
+    },
+    {
+      "true label": "machine",
+      "length": "64",
+      "E1": 0.9884,
+      "E2": 0.9324
+    },
+    {
+      "true label": "machine",
+      "length": "96",
+      "E1": 0.9976,
+      "E2": 0.9759
+    },
+    {
+      "true label": "machine",
+      "length": "128",
+      "E1": 0.9989,
+      "E2": 0.9867
+    },
+    {
+      "true label": "machine",
+      "length": "full",
+      "E1": 0.9998,
+      "E2": 0.993
+    }
+  ],
+  "C_calibration": [
+    {
+      "set": "BLOOMz",
+      "model": "B0",
+      "ECE before": 0.271,
+      "ECE after temp. scaling": 0.2829
+    },
+    {
+      "set": "BLOOMz",
+      "model": "E1",
+      "ECE before": 0.1766,
+      "ECE after temp. scaling": 0.1537
+    },
+    {
+      "set": "BLOOMz",
+      "model": "E2",
+      "ECE before": 0.2623,
+      "ECE after temp. scaling": 0.2473
+    },
+    {
+      "set": "test clean",
+      "model": "B0",
+      "ECE before": 0.0173,
+      "ECE after temp. scaling": 0.0156
+    },
+    {
+      "set": "test clean",
+      "model": "E1",
+      "ECE before": 0.0148,
+      "ECE after temp. scaling": 0.0066
+    },
+    {
+      "set": "test clean",
+      "model": "E2",
+      "ECE before": 0.0105,
+      "ECE after temp. scaling": 0.0049
+    },
+    {
+      "set": "test synonym_heavy",
+      "model": "B0",
+      "ECE before": 0.0196,
+      "ECE after temp. scaling": 0.0302
+    },
+    {
+      "set": "test synonym_heavy",
+      "model": "E1",
+      "ECE before": 0.0439,
+      "ECE after temp. scaling": 0.0334
+    },
+    {
+      "set": "test synonym_heavy",
+      "model": "E2",
+      "ECE before": 0.0142,
+      "ECE after temp. scaling": 0.0067
+    },
+    {
+      "set": "test trunc_heavy",
+      "model": "B0",
+      "ECE before": 0.1321,
+      "ECE after temp. scaling": 0.1432
+    },
+    {
+      "set": "test trunc_heavy",
+      "model": "E1",
+      "ECE before": 0.2293,
+      "ECE after temp. scaling": 0.2024
+    },
+    {
+      "set": "test trunc_heavy",
+      "model": "E2",
+      "ECE before": 0.1086,
+      "ECE after temp. scaling": 0.0868
+    },
+    {
+      "set": "test typo_heavy",
+      "model": "B0",
+      "ECE before": 0.0116,
+      "ECE after temp. scaling": 0.0155
+    },
+    {
+      "set": "test typo_heavy",
+      "model": "E1",
+      "ECE before": 0.0948,
+      "ECE after temp. scaling": 0.0765
+    },
+    {
+      "set": "test typo_heavy",
+      "model": "E2",
+      "ECE before": 0.0145,
+      "ECE after temp. scaling": 0.0091
+    }
+  ],
+  "C_thresholds": [
+    {
+      "set": "BLOOMz",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B0",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.046
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.0184
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.386
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E2",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.2929
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "best val macro-F1",
+      "model": "B0",
+      "macro_f1": 0.5361,
+      "fpr_human": 0.1535,
+      "tpr_machine": 0.2985
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "best val macro-F1",
+      "model": "B1",
+      "macro_f1": 0.4481,
+      "fpr_human": 0.112,
+      "tpr_machine": 0.1589
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "best val macro-F1",
+      "model": "E1",
+      "macro_f1": 0.735,
+      "fpr_human": 0.0183,
+      "tpr_machine": 0.5206
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "best val macro-F1",
+      "model": "E2",
+      "macro_f1": 0.6761,
+      "fpr_human": 0.023,
+      "tpr_machine": 0.4278
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B0",
+      "macro_f1": 0.5244,
+      "fpr_human": 0.1354,
+      "tpr_machine": 0.2713
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B1",
+      "macro_f1": 0.4481,
+      "fpr_human": 0.112,
+      "tpr_machine": 0.1589
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E1",
+      "macro_f1": 0.8127,
+      "fpr_human": 0.0446,
+      "tpr_machine": 0.6799
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E2",
+      "macro_f1": 0.7039,
+      "fpr_human": 0.0308,
+      "tpr_machine": 0.4786
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "val FPR = 1%",
+      "model": "B0",
+      "macro_f1": 0.3966,
+      "fpr_human": 0.0176,
+      "tpr_machine": 0.0676
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "val FPR = 1%",
+      "model": "B1",
+      "macro_f1": 0.3458,
+      "fpr_human": 0.0094,
+      "tpr_machine": 0.016
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "val FPR = 1%",
+      "model": "E1",
+      "macro_f1": 0.7111,
+      "fpr_human": 0.0141,
+      "tpr_machine": 0.4786
+    },
+    {
+      "set": "BLOOMz",
+      "rule": "val FPR = 1%",
+      "model": "E2",
+      "macro_f1": 0.678,
+      "fpr_human": 0.0234,
+      "tpr_machine": 0.4314
+    },
+    {
+      "set": "test clean",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B0",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.6113
+    },
+    {
+      "set": "test clean",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.366
+    },
+    {
+      "set": "test clean",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.9889
+    },
+    {
+      "set": "test clean",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E2",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.9891
+    },
+    {
+      "set": "test clean",
+      "rule": "best val macro-F1",
+      "model": "B0",
+      "macro_f1": 0.874,
+      "fpr_human": 0.1307,
+      "tpr_machine": 0.8787
+    },
+    {
+      "set": "test clean",
+      "rule": "best val macro-F1",
+      "model": "B1",
+      "macro_f1": 0.7859,
+      "fpr_human": 0.168,
+      "tpr_machine": 0.7407
+    },
+    {
+      "set": "test clean",
+      "rule": "best val macro-F1",
+      "model": "E1",
+      "macro_f1": 0.9892,
+      "fpr_human": 0.0113,
+      "tpr_machine": 0.9898
+    },
+    {
+      "set": "test clean",
+      "rule": "best val macro-F1",
+      "model": "E2",
+      "macro_f1": 0.989,
+      "fpr_human": 0.0109,
+      "tpr_machine": 0.9889
+    },
+    {
+      "set": "test clean",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B0",
+      "macro_f1": 0.875,
+      "fpr_human": 0.1147,
+      "tpr_machine": 0.8647
+    },
+    {
+      "set": "test clean",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B1",
+      "macro_f1": 0.7859,
+      "fpr_human": 0.168,
+      "tpr_machine": 0.7407
+    },
+    {
+      "set": "test clean",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E1",
+      "macro_f1": 0.9843,
+      "fpr_human": 0.0271,
+      "tpr_machine": 0.9958
+    },
+    {
+      "set": "test clean",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E2",
+      "macro_f1": 0.9878,
+      "fpr_human": 0.016,
+      "tpr_machine": 0.9916
+    },
+    {
+      "set": "test clean",
+      "rule": "val FPR = 1%",
+      "model": "B0",
+      "macro_f1": 0.7895,
+      "fpr_human": 0.01,
+      "tpr_machine": 0.6047
+    },
+    {
+      "set": "test clean",
+      "rule": "val FPR = 1%",
+      "model": "B1",
+      "macro_f1": 0.628,
+      "fpr_human": 0.0093,
+      "tpr_machine": 0.3433
+    },
+    {
+      "set": "test clean",
+      "rule": "val FPR = 1%",
+      "model": "E1",
+      "macro_f1": 0.9881,
+      "fpr_human": 0.008,
+      "tpr_machine": 0.9842
+    },
+    {
+      "set": "test clean",
+      "rule": "val FPR = 1%",
+      "model": "E2",
+      "macro_f1": 0.9888,
+      "fpr_human": 0.0116,
+      "tpr_machine": 0.9891
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B0",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.5207
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.128
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.9511
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E2",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.9789
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "best val macro-F1",
+      "model": "B0",
+      "macro_f1": 0.8397,
+      "fpr_human": 0.0707,
+      "tpr_machine": 0.7527
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "best val macro-F1",
+      "model": "B1",
+      "macro_f1": 0.3527,
+      "fpr_human": 0.0013,
+      "tpr_machine": 0.018
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "best val macro-F1",
+      "model": "E1",
+      "macro_f1": 0.8654,
+      "fpr_human": 0.0,
+      "tpr_machine": 0.7364
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "best val macro-F1",
+      "model": "E2",
+      "macro_f1": 0.9811,
+      "fpr_human": 0.0056,
+      "tpr_machine": 0.9678
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B0",
+      "macro_f1": 0.8346,
+      "fpr_human": 0.052,
+      "tpr_machine": 0.7253
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B1",
+      "macro_f1": 0.3527,
+      "fpr_human": 0.0013,
+      "tpr_machine": 0.018
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E1",
+      "macro_f1": 0.9517,
+      "fpr_human": 0.0042,
+      "tpr_machine": 0.9078
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E2",
+      "macro_f1": 0.9838,
+      "fpr_human": 0.0089,
+      "tpr_machine": 0.9764
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "val FPR = 1%",
+      "model": "B0",
+      "macro_f1": 0.6683,
+      "fpr_human": 0.0027,
+      "tpr_machine": 0.3987
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "val FPR = 1%",
+      "model": "B1",
+      "macro_f1": 0.3348,
+      "fpr_human": 0.0,
+      "tpr_machine": 0.0013
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "val FPR = 1%",
+      "model": "E1",
+      "macro_f1": 0.8197,
+      "fpr_human": 0.0,
+      "tpr_machine": 0.6533
+    },
+    {
+      "set": "test synonym_heavy",
+      "rule": "val FPR = 1%",
+      "model": "E2",
+      "macro_f1": 0.9799,
+      "fpr_human": 0.0062,
+      "tpr_machine": 0.966
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B0",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.2233
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.0847
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.2758
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E2",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.5169
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "best val macro-F1",
+      "model": "B0",
+      "macro_f1": 0.6557,
+      "fpr_human": 0.578,
+      "tpr_machine": 0.9347
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "best val macro-F1",
+      "model": "B1",
+      "macro_f1": 0.5578,
+      "fpr_human": 0.088,
+      "tpr_machine": 0.2893
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "best val macro-F1",
+      "model": "E1",
+      "macro_f1": 0.8093,
+      "fpr_human": 0.2191,
+      "tpr_machine": 0.8398
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "best val macro-F1",
+      "model": "E2",
+      "macro_f1": 0.8698,
+      "fpr_human": 0.0851,
+      "tpr_machine": 0.8258
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B0",
+      "macro_f1": 0.6729,
+      "fpr_human": 0.5407,
+      "tpr_machine": 0.9213
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B1",
+      "macro_f1": 0.5578,
+      "fpr_human": 0.088,
+      "tpr_machine": 0.2893
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E1",
+      "macro_f1": 0.7461,
+      "fpr_human": 0.4582,
+      "tpr_machine": 0.9753
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E2",
+      "macro_f1": 0.8643,
+      "fpr_human": 0.1493,
+      "tpr_machine": 0.88
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "val FPR = 1%",
+      "model": "B0",
+      "macro_f1": 0.7499,
+      "fpr_human": 0.156,
+      "tpr_machine": 0.66
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "val FPR = 1%",
+      "model": "B1",
+      "macro_f1": 0.4037,
+      "fpr_human": 0.006,
+      "tpr_machine": 0.0687
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "val FPR = 1%",
+      "model": "E1",
+      "macro_f1": 0.782,
+      "fpr_human": 0.1744,
+      "tpr_machine": 0.746
+    },
+    {
+      "set": "test trunc_heavy",
+      "rule": "val FPR = 1%",
+      "model": "E2",
+      "macro_f1": 0.8661,
+      "fpr_human": 0.0911,
+      "tpr_machine": 0.8251
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B0",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.5367
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "B1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.0733
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E1",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.8709
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "TPR at 1% FPR (oracle)",
+      "model": "E2",
+      "macro_f1": null,
+      "fpr_human": null,
+      "tpr_machine": 0.9742
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "best val macro-F1",
+      "model": "B0",
+      "macro_f1": 0.8685,
+      "fpr_human": 0.092,
+      "tpr_machine": 0.8293
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "best val macro-F1",
+      "model": "B1",
+      "macro_f1": 0.3348,
+      "fpr_human": 0.0,
+      "tpr_machine": 0.0013
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "best val macro-F1",
+      "model": "E1",
+      "macro_f1": 0.7642,
+      "fpr_human": 0.0,
+      "tpr_machine": 0.5582
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "best val macro-F1",
+      "model": "E2",
+      "macro_f1": 0.9838,
+      "fpr_human": 0.0147,
+      "tpr_machine": 0.9822
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B0",
+      "macro_f1": 0.8646,
+      "fpr_human": 0.0787,
+      "tpr_machine": 0.8087
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "B1",
+      "macro_f1": 0.3348,
+      "fpr_human": 0.0,
+      "tpr_machine": 0.0013
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E1",
+      "macro_f1": 0.8961,
+      "fpr_human": 0.0033,
+      "tpr_machine": 0.798
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "default (0.5 / B1 val-F1)",
+      "model": "E2",
+      "macro_f1": 0.9821,
+      "fpr_human": 0.0218,
+      "tpr_machine": 0.986
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "val FPR = 1%",
+      "model": "B0",
+      "macro_f1": 0.7186,
+      "fpr_human": 0.0047,
+      "tpr_machine": 0.4793
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "val FPR = 1%",
+      "model": "B1",
+      "macro_f1": 0.3333,
+      "fpr_human": 0.0,
+      "tpr_machine": 0.0
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "val FPR = 1%",
+      "model": "E1",
+      "macro_f1": 0.7179,
+      "fpr_human": 0.0,
+      "tpr_machine": 0.4818
+    },
+    {
+      "set": "test typo_heavy",
+      "rule": "val FPR = 1%",
+      "model": "E2",
+      "macro_f1": 0.9839,
+      "fpr_human": 0.0142,
+      "tpr_machine": 0.982
+    }
+  ],
+  "C_bloomz_recalibration": {
+    "B0": {
+      "macro-F1 default threshold": 0.5245,
+      "macro-F1 BLOOMz threshold": 0.5677,
+      "FPR BLOOMz threshold": 0.3754
+    },
+    "B1": {
+      "macro-F1 default threshold": 0.4477,
+      "macro-F1 BLOOMz threshold": 0.5912,
+      "FPR BLOOMz threshold": 0.4733
+    },
+    "E1": {
+      "macro-F1 default threshold": 0.8144,
+      "macro-F1 BLOOMz threshold": 0.8333,
+      "FPR BLOOMz threshold": 0.1179
+    },
+    "E2": {
+      "macro-F1 default threshold": 0.7042,
+      "macro-F1 BLOOMz threshold": 0.7963,
+      "FPR BLOOMz threshold": 0.0971
+    }
+  },
+  "C_bloomz_gap": [
+    {
+      "seed": 42,
+      "E1 - E2 (default threshold)": 0.0705,
+      "E1 - E2 (BLOOMz threshold)": 0.0534
+    },
+    {
+      "seed": 13,
+      "E1 - E2 (default threshold)": 0.1103,
+      "E1 - E2 (BLOOMz threshold)": 0.0679
+    },
+    {
+      "seed": 2024,
+      "E1 - E2 (default threshold)": 0.1497,
+      "E1 - E2 (BLOOMz threshold)": -0.0102
+    }
+  ],
+  "D_rq1_seed_stats": {
+    "mean": 0.036404296486859646,
+    "sd_over_seeds": 0.012804896417118808,
+    "t_ci_low": 0.004595170402432319,
+    "t_ci_high": 0.06821342257128697,
+    "p_t_greater_0": 0.019426521849575534,
+    "seeds_positive": "3/3",
+    "mean_within_seed_boot_sd": 0.0025774778072452397,
+    "p_t_greater_target": 0.23882870079220742,
+    "hier_ci_low": 0.025469700696262046,
+    "hier_ci_high": 0.04935629533684404
+  },
+  "D_rq1_per_seed": [
+    {
+      "comparison": "RQ1: seen conditions",
+      "seed": 42,
+      "E1 avg drop": -0.0546,
+      "E2 avg drop": -0.0275,
+      "gain (E2 - E1)": 0.0271,
+      "gain 95% CI": "[0.022, 0.032]"
+    },
+    {
+      "comparison": "RQ1: seen conditions",
+      "seed": 13,
+      "E1 avg drop": -0.0696,
+      "E2 avg drop": -0.0186,
+      "gain (E2 - E1)": 0.051,
+      "gain 95% CI": "[0.046, 0.056]"
+    },
+    {
+      "comparison": "RQ1: seen conditions",
+      "seed": 2024,
+      "E1 avg drop": -0.0576,
+      "E2 avg drop": -0.0265,
+      "gain (E2 - E1)": 0.0311,
+      "gain 95% CI": "[0.026, 0.036]"
+    }
+  ],
+  "D_per_condition": [
+    {
+      "condition": "typo_light",
+      "seed 42": 0.0067,
+      "seed 13": 0.005,
+      "seed 2024": 0.0017,
+      "mean": 0.0044,
+      "sd_over_seeds": 0.0025,
+      "hier_ci_low": 0.0001,
+      "hier_ci_high": 0.0095,
+      "seeds_positive": "3/3"
+    },
+    {
+      "condition": "typo_medium",
+      "seed 42": 0.0247,
+      "seed 13": 0.0334,
+      "seed 2024": 0.024,
+      "mean": 0.0274,
+      "sd_over_seeds": 0.0052,
+      "hier_ci_low": 0.0198,
+      "hier_ci_high": 0.0352,
+      "seeds_positive": "3/3"
+    },
+    {
+      "condition": "typo_heavy",
+      "seed 42": 0.0875,
+      "seed 13": 0.1219,
+      "seed 2024": 0.0892,
+      "mean": 0.0995,
+      "sd_over_seeds": 0.0194,
+      "hier_ci_low": 0.0809,
+      "hier_ci_high": 0.1207,
+      "seeds_positive": "3/3"
+    },
+    {
+      "condition": "synonym_light",
+      "seed 42": 0.0037,
+      "seed 13": -0.0017,
+      "seed 2024": -0.0003,
+      "mean": 0.0006,
+      "sd_over_seeds": 0.0028,
+      "hier_ci_low": -0.003,
+      "hier_ci_high": 0.0041,
+      "seeds_positive": "1/3"
+    },
+    {
+      "condition": "synonym_medium",
+      "seed 42": 0.006,
+      "seed 13": 0.0117,
+      "seed 2024": 0.0007,
+      "mean": 0.0061,
+      "sd_over_seeds": 0.0055,
+      "hier_ci_low": 0.0002,
+      "hier_ci_high": 0.0127,
+      "seeds_positive": "3/3"
+    },
+    {
+      "condition": "synonym_heavy",
+      "seed 42": 0.0203,
+      "seed 13": 0.0469,
+      "seed 2024": 0.016,
+      "mean": 0.0277,
+      "sd_over_seeds": 0.0167,
+      "hier_ci_low": 0.014,
+      "hier_ci_high": 0.0458,
+      "seeds_positive": "3/3"
+    },
+    {
+      "condition": "trunc_light",
+      "seed 42": 0.0218,
+      "seed 13": 0.013,
+      "seed 2024": 0.0221,
+      "mean": 0.019,
+      "sd_over_seeds": 0.0051,
+      "hier_ci_low": 0.0118,
+      "hier_ci_high": 0.0259,
+      "seeds_positive": "3/3"
+    },
+    {
+      "condition": "trunc_medium",
+      "seed 42": 0.0604,
+      "seed 13": 0.0685,
+      "seed 2024": 0.0696,
+      "mean": 0.0662,
+      "sd_over_seeds": 0.0051,
+      "hier_ci_low": 0.0549,
+      "hier_ci_high": 0.0781,
+      "seeds_positive": "3/3"
+    },
+    {
+      "condition": "trunc_heavy",
+      "seed 42": 0.1119,
+      "seed 13": 0.1484,
+      "seed 2024": 0.141,
+      "mean": 0.1338,
+      "sd_over_seeds": 0.0193,
+      "hier_ci_low": 0.1107,
+      "hier_ci_high": 0.1565,
+      "seeds_positive": "3/3"
+    }
+  ],
+  "D_fpr_trunc_heavy": [
+    {
+      "seed": 42,
+      "E1 FPR": 0.4853,
+      "E2 FPR": 0.266
+    },
+    {
+      "seed": 13,
+      "E1 FPR": 0.4773,
+      "E2 FPR": 0.1253
+    },
+    {
+      "seed": 2024,
+      "E1 FPR": 0.5073,
+      "E2 FPR": 0.0567
+    }
+  ],
+  "D_bloomz_gap_stats": {
+    "mean": 0.11073817673198039,
+    "sd_over_seeds": 0.03953345099971313,
+    "t_ci_low": 0.01253164022917623,
+    "t_ci_high": 0.20894471323478453,
+    "p_t_greater_0": 0.019977043850377053,
+    "seeds_positive": "3/3",
+    "mean_within_seed_boot_sd": 0.005422214655272449,
+    "hier_ci_low": 0.07330244583279949,
+    "hier_ci_high": 0.1482954478085378
+  },
+  "E_synonym_auto": {
+    "texts_checked": 3000,
+    "identical_to_saved_condition": 1.0,
+    "replacements": 55328,
+    "share_same_pos_sense": 0.7416678716020821,
+    "share_multi_word": 0.21726792943898207,
+    "share_new_capitalised": 0.014748409485251591
+  },
+  "F_fast_detectgpt": {
+    "model": "EleutherAI/gpt-neo-1.3B",
+    "threshold": 1.6716139793395994,
+    "clean_macro_f1": 0.8434866023970673,
+    "mean_degraded_macro_f1": 0.5475107864828165,
+    "mean_unseen_macro_f1": 0.5471020275658717,
+    "bloomz_macro_f1": 0.451609262685297,
+    "table": [
+      {
+        "condition": "clean",
+        "macro_f1": 0.8435,
+        "fpr_human": 0.0567,
+        "tpr_machine": 0.7467,
+        "auroc": 0.8962,
+        "B1 GPT-2 macro-F1 (reference)": 0.7859
+      },
+      {
+        "condition": "typo_light",
+        "macro_f1": 0.5891,
+        "fpr_human": 0.002,
+        "tpr_machine": 0.2847,
+        "auroc": 0.8435,
+        "B1 GPT-2 macro-F1 (reference)": 0.5304
+      },
+      {
+        "condition": "typo_medium",
+        "macro_f1": 0.4623,
+        "fpr_human": 0.0,
+        "tpr_machine": 0.1287,
+        "auroc": 0.8153,
+        "B1 GPT-2 macro-F1 (reference)": 0.3653
+      },
+      {
+        "condition": "typo_heavy",
+        "macro_f1": 0.3693,
+        "fpr_human": 0.0,
+        "tpr_machine": 0.0333,
+        "auroc": 0.7585,
+        "B1 GPT-2 macro-F1 (reference)": 0.3348
+      },
+      {
+        "condition": "synonym_light",
+        "macro_f1": 0.5764,
+        "fpr_human": 0.0,
+        "tpr_machine": 0.2667,
+        "auroc": 0.8557,
+        "B1 GPT-2 macro-F1 (reference)": 0.6218
+      },
+      {
+        "condition": "synonym_medium",
+        "macro_f1": 0.4247,
+        "fpr_human": 0.0007,
+        "tpr_machine": 0.0887,
+        "auroc": 0.7983,
+        "B1 GPT-2 macro-F1 (reference)": 0.4229
+      },
+      {
+        "condition": "synonym_heavy",
+        "macro_f1": 0.3832,
+        "fpr_human": 0.0,
+        "tpr_machine": 0.0467,
+        "auroc": 0.7485,
+        "B1 GPT-2 macro-F1 (reference)": 0.3527
+      },
+      {
+        "condition": "trunc_light",
+        "macro_f1": 0.8147,
+        "fpr_human": 0.0493,
+        "tpr_machine": 0.6853,
+        "auroc": 0.8827,
+        "B1 GPT-2 macro-F1 (reference)": 0.7421
+      },
+      {
+        "condition": "trunc_medium",
+        "macro_f1": 0.7282,
+        "fpr_human": 0.0547,
+        "tpr_machine": 0.534,
+        "auroc": 0.8389,
+        "B1 GPT-2 macro-F1 (reference)": 0.657
+      },
+      {
+        "condition": "trunc_heavy",
+        "macro_f1": 0.5797,
+        "fpr_human": 0.0407,
+        "tpr_machine": 0.2933,
+        "auroc": 0.7636,
+        "B1 GPT-2 macro-F1 (reference)": 0.5578
+      },
+      {
+        "condition": "unseen: typo_extreme",
+        "macro_f1": 0.3422,
+        "fpr_human": 0.0,
+        "tpr_machine": 0.008,
+        "auroc": 0.7206,
+        "B1 GPT-2 macro-F1 (reference)": 0.3341
+      },
+      {
+        "condition": "unseen: synonym_extreme",
+        "macro_f1": 0.37,
+        "fpr_human": 0.0,
+        "tpr_machine": 0.034,
+        "auroc": 0.724,
+        "B1 GPT-2 macro-F1 (reference)": 0.3382
+      },
+      {
+        "condition": "unseen: trunc_96",
+        "macro_f1": 0.7821,
+        "fpr_human": 0.048,
+        "tpr_machine": 0.624,
+        "auroc": 0.8684,
+        "B1 GPT-2 macro-F1 (reference)": 0.7106
+      },
+      {
+        "condition": "unseen: trunc_16",
+        "macro_f1": 0.4498,
+        "fpr_human": 0.0307,
+        "tpr_machine": 0.126,
+        "auroc": 0.6849,
+        "B1 GPT-2 macro-F1 (reference)": 0.4419
+      },
+      {
+        "condition": "unseen: word_drop",
+        "macro_f1": 0.3961,
+        "fpr_human": 0.0,
+        "tpr_machine": 0.0593,
+        "auroc": 0.8142,
+        "B1 GPT-2 macro-F1 (reference)": 0.3707
+      },
+      {
+        "condition": "unseen: sentence_shuffle",
+        "macro_f1": 0.7875,
+        "fpr_human": 0.0127,
+        "tpr_machine": 0.6033,
+        "auroc": 0.9041,
+        "B1 GPT-2 macro-F1 (reference)": 0.7575
+      },
+      {
+        "condition": "unseen: lower_no_punct",
+        "macro_f1": 0.742,
+        "fpr_human": 0.0113,
+        "tpr_machine": 0.5233,
+        "auroc": 0.8576,
+        "B1 GPT-2 macro-F1 (reference)": 0.531
+      },
+      {
+        "condition": "unseen: ocr_noise",
+        "macro_f1": 0.5369,
+        "fpr_human": 0.0013,
+        "tpr_machine": 0.2167,
+        "auroc": 0.8113,
+        "B1 GPT-2 macro-F1 (reference)": 0.3591
+      },
+      {
+        "condition": "unseen: homoglyph",
+        "macro_f1": 0.5173,
+        "fpr_human": 0.0013,
+        "tpr_machine": 0.1927,
+        "auroc": 0.8133,
+        "B1 GPT-2 macro-F1 (reference)": 0.3378
+      },
+      {
+        "condition": "BLOOMz",
+        "macro_f1": 0.4516,
+        "fpr_human": 0.0509,
+        "tpr_machine": 0.1385,
+        "auroc": 0.4813,
+        "B1 GPT-2 macro-F1 (reference)": 0.4481
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "datasets": "5.0.1",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "nltk": "3.10.4",
+    "matplotlib": "3.10.0"
+  }
+}
